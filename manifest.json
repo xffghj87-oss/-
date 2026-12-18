@@ -1,0 +1,19 @@
+{
+  "id": "./",
+  "name": "الحصون الخمسة لحفظ القرآن",
+  "short_name": "الحصون الخمسة",
+  "description": "مخطط يومي لحفظ ومراجعة القرآن بطريقة الحصون الخمسة",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "dir": "rtl",
+  "lang": "ar",
+  "background_color": "#EBF1ED",
+  "theme_color": "#17795B",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
